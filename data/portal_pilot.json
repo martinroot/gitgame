@@ -1,0 +1,130 @@
+{
+  "selected_at": "2026-11-26",
+  "criteria": "5 stars; real gameplay depth; touch + keyboard input; viewport/mobile markup; readable or cleanly buildable code; node --check OK; size under 50 MB initial",
+  "selection": [
+    {
+      "slug": "crayon-contraptions",
+      "title": "Crayon Contraptions",
+      "stars": 5,
+      "source": "https://github.com/winchxyz/crayon-contraptions",
+      "license": "MIT",
+      "size_mb": 3.71,
+      "license_ok": true,
+      "why": "100 levels, seven crayons with distinct physics, live levels and bosses; modular js/levels.js, js/draw.js, tools/archetypes.js; pointer + keyboard, rAF loop, viewport meta",
+      "code": "readable ES modules; node --check OK; local assets"
+    },
+    {
+      "slug": "ragdoll-drop",
+      "title": "Ragdoll Drop",
+      "stars": 5,
+      "source": "https://github.com/aussiescupper/ragdoll-drop",
+      "license": "no SPDX license detected on GitHub",
+      "size_mb": 1.24,
+      "license_ok": false,
+      "why": "three modes (tower drops, slice lab, colosseum) and 18 endings; explicit joystick + pointer + keyboard controls; PWA; strong depth signals (96 level references)",
+      "code": "single large game.html plus build.js; node --check OK; gate: obtain redistribution permission from repo owner"
+    },
+    {
+      "slug": "wobble-wheels",
+      "title": "Wobble Wheels",
+      "stars": 5,
+      "source": "https://github.com/mister-giga/wobble-wheels",
+      "license": "no SPDX license detected on GitHub",
+      "size_mb": 0.52,
+      "license_ok": false,
+      "why": "build wobbly cars from beams/wheels/springs/rockets, 30 maps; explicit phone support (joystick zone, pointer), keyboard, 81 level references",
+      "code": "plain JS modules including planck.min.js; node --check OK; gate: redistribution permission"
+    },
+    {
+      "slug": "soccer-game",
+      "title": "Touchline — Arcade Soccer",
+      "stars": 5,
+      "source": "https://github.com/ctbot000/soccer-game",
+      "license": "MIT",
+      "size_mb": 0.09,
+      "license_ok": true,
+      "why": "team selection, difficulty, match length, AI roles; pointer controls shown automatically on coarse-pointer devices; keyboard fallback; modular js/ai.js, physics.js, sim.js, world.js",
+      "code": "clean Canvas2D modules, zero external URLs, node --check OK"
+    },
+    {
+      "slug": "fishing-game",
+      "title": "Deep Blue — Fishing",
+      "stars": 5,
+      "source": "https://github.com/ctbot000/fishing-game",
+      "license": "MIT",
+      "size_mb": 0.1,
+      "license_ok": true,
+      "why": "22 fish species, cast/dig/drag mechanics, tap/drag steering and keyboard; compact modular js/game.js, render.js, ui.js, config.js",
+      "code": "zero external URLs, node --check OK, already used in live checkout smoke tests"
+    },
+    {
+      "slug": "afterlight",
+      "title": "Afterlight",
+      "stars": 5,
+      "source": "https://github.com/tokenmaxxing-ai/afterlight",
+      "license": "MIT",
+      "size_mb": 9.43,
+      "license_ok": true,
+      "why": "nine weapons, five worlds, ice-shatter combos, slow motion; OrbitControls pointer + keyboard; large but well-structured dist/sandbox.js with local assets",
+      "code": "MIT, node --check OK; external URLs are documentation/license links, not runtime dependencies (verify with network capture)"
+    },
+    {
+      "slug": "ricochet-rush",
+      "title": "Ricochet Rush",
+      "stars": 5,
+      "source": "https://github.com/dannyking6/ricochet-rush",
+      "license": "no SPDX license detected on GitHub",
+      "size_mb": 10.29,
+      "license_ok": false,
+      "why": "self-contained offline physics puzzle with strong engagement signals (37 level refs, 23 save refs); touch + keyboard; best technical readiness: playgama-bridge.js already bundled",
+      "code": "minified JS + wasm/data; syntax OK; gate: redistribution permission, ideally reuse existing Bridge integration"
+    },
+    {
+      "slug": "jamblob-sandbox",
+      "title": "Jamblob Sandbox",
+      "stars": 5,
+      "source": "https://github.com/jamblob/jamblob-sandbox",
+      "license": "MIT",
+      "size_mb": 1.25,
+      "license_ok": true,
+      "why": "12 musical ragdolls, traps/props, Web Audio jam mode; pointer + keyboard, 14 loop calls; good replayability",
+      "code": "game.js readable, node --check OK; action: bundle Google Font locally for portals that forbid external requests"
+    },
+    {
+      "slug": "swarmlings",
+      "title": "Swarmlings",
+      "stars": 5,
+      "source": "https://github.com/aifriendly/swarmlings",
+      "license": "MIT",
+      "size_mb": 0.34,
+      "license_ok": true,
+      "why": "virtual pet grows into a civilization with stats/phases and emergent behavior; pointer + keyboard, saves, 167 depth refs; single zero-dependency HTML file",
+      "code": "MIT, node --check OK; huge single index.html but no build step and no external dependencies"
+    },
+    {
+      "slug": "astra-smash-karts",
+      "title": "Smash Karts Arena",
+      "stars": 5,
+      "source": "https://github.com/martinroot/astra-smash-karts",
+      "license": "no SPDX license detected on GitHub",
+      "size_mb": 2.89,
+      "license_ok": false,
+      "why": "3D kart battle with bots, 11 weapons, kart choice; touch (27 refs) and keyboard (116 refs); compact standalone bundle",
+      "code": "minified renderer/index bundles; syntax OK; gate: redistribution permission; licensed fallback: bunbetsu-beat"
+    }
+  ],
+  "license_gate": {
+    "rule": "Do not upload a game until license_ok is true or the repo owner explicitly allows redistribution.",
+    "blocked_slugs": ["ragdoll-drop", "wobble-wheels", "ricochet-rush", "astra-smash-karts"],
+    "licensed_fallbacks": ["bunbetsu-beat (MIT, 3D rhythm game, weaker mobile input)", "soccer-car (MIT, car soccer, desktop-oriented)", "dunekeep-rts (Apache-2.0, deep RTS, desktop-only)"]
+  },
+  "excluded_examples": [
+    {"slug": "hallowmere", "reason": "66 MB, 80 external URLs, heavy action RPG"},
+    {"slug": "tokken", "reason": "242 MB, 402 external URLs, PWA with netcode"},
+    {"slug": "timbertrail", "reason": "125 MB, 159 external URLs"},
+    {"slug": "h5-pvz-mahjong", "reason": "785 files, weak touch/keyboard signals"},
+    {"slug": "dunekeep-rts", "reason": "deep and Apache-2.0 but zero touch/keyboard event signals — desktop-only"},
+    {"slug": "lucky-bastard-astra", "reason": "good depth but no touch/keyboard signals, clicker-style"},
+    {"slug": "elevator-town", "reason": "simple kids game, no depth/controls signals"}
+  ]
+}
