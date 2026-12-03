@@ -35,7 +35,10 @@
       "why": "build wobbly cars from beams/wheels/springs/rockets, 30 maps; explicit phone support (joystick zone, pointer), keyboard, 81 level references",
       "code": "plain JS modules including planck.min.js; node --check OK; gate: redistribution permission",
       "clean_deploy_url": "https://gitgame.live/wobble-wheels-clean/",
-      "clean_source_commit": "b36f4d3 (2026-10-07)"
+      "clean_source_commit": "b36f4d3 (2026-10-07)",
+      "modernized_branch": "modernized @ /home/drogame/build/portal_builds/wobble-wheels-clean",
+      "modernized_deploy": "https://gitgame.live/wobble-wheels-clean/",
+      "modernized_levels": 60
     },
     {
       "slug": "soccer-game",

@@ -164,3 +164,28 @@ Browser smoke: https://gitgame.live/wobble-wheels-clean/ → PLAY → level grid
 - **License:** upstream repo has no SPDX license; all work is local until permission is obtained.
 - **Open question:** should daily challenges be server-seeded (cheat-resistant) or client-seeded (simpler)? Start client-seeded.
 - **Open question:** do ghosts count as personal data under portal terms? They contain only gameplay coordinates, no PII; still verify each portal's policy before uploading.
+
+
+## Implementation status (2026-12-03)
+All four phases are implemented in `/home/drogame/build/portal_builds/wobble-wheels-clean` on branch `modernized`; the public build is at **https://gitgame.live/wobble-wheels-clean/**. The catalog snapshot `/var/www/fapa.io/dsgame/catalog/wobble-wheels/` was not touched.
+
+Commits, in order:
+- `72c302d` Phase 1a — TB ops `pendulum/lift/crusher/cargo`, level `goal` field
+- `9f97a2b` Phase 1b-c — kinematic hazards in `sim.buildObjects()` / animated in `step()`, cargo-loss detection
+- `667d728` Phase 1d — hazard rendering (amended once for a brace typo)
+- `de9c56f` Phase 1e — `propeller` and `shock` parts, physics, rendering, toolbar key; propeller force-sign bug found and fixed via `tools/test_newparts.js`
+- `537fb41` propeller lift smoke test (propeller chassis ends 3.87 m higher than plain chassis)
+- `47b86f9` Phase 2 — `js/goals.js` with classic/cargo/flip/survive/target/nobreak; survive auto-finish and flip tracking in `game.js`
+- `c217d25` goal rule smoke test (7/7 OK)
+- `c1579f2` Phase 3 — ghost tracks in saves, slow-mo on joint breaks, visual-only floppy driver, star-based part unlocks, daily challenge button + `WW.dailyDef()`
+- `36f56c0` Phase 4 — `js/levels-extra.js`: 30 new levels (31–60), 60 total
+
+Verification actually run:
+- `for f in js/*.js tools/*.js; do node --check "$f"; done` — no syntax errors
+- `node tools/verify.js` at `--dt=30`, `--dt=60`, `--dt=144` — **60 OK / 0 FAIL** each
+- `node tools/test_newparts.js` — `OK: propeller lifts`
+- `node tools/test_goals.js` — all 7 assertions OK
+- `node tools/verify_daily.js` for 2026-11-26, 2026-12-03, 2026-12-25, 2027-01-01, 2026-06-15 — daily hint finishes on every sampled date
+- Browser: menu shows 60 levels and the 📅 daily button; level 31 opens with `$173 / $260` hint; GO enters play mode; screenshot confirms floppy driver, HUD and joystick render
+
+Still open (from `docs/wobble-wheels-modernization.md`, not part of this gameplay pass): bundle the Google Font locally, add the Playgama/Yandex/Poki platform adapter, and resolve the upstream license before publishing.

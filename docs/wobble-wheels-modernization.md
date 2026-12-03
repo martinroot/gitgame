@@ -164,3 +164,7 @@ Emit `WW.Platform.event('level_start'|'level_finish'|'level_fail'|'joint_break',
 - **Webfont removal** changes the visual identity slightly; accept system-font fallback if bundling is inconvenient.
 - **Headless verification** cannot prove touch feel; one manual phone test is needed before shipping to portals.
 - **Open question:** should the modernized build use our own checkout from inside the game (source-code purchase), or stay purely ad-monetized? Portal terms may forbid outgoing commerce links inside the build.
+
+
+## Status note
+Gameplay phases 1-4 were implemented separately; see `docs/wobble-wheels-levels-modernization.md` for the implementation log. The portability tasks above (local font, platform adapter, visible render-error guard, HTML escaping, cloud-save hooks) are still pending.
