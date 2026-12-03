@@ -2,6 +2,8 @@
 
 Source: `https://github.com/mister-giga/wobble-wheels` @ `b36f4d3` (2026-10-07). Clean copy: `/home/drogame/build/portal_builds/wobble-wheels-clean`. Clean public deploy: **https://gitgame.live/wobble-wheels-clean/**. The copy in `/var/www/fapa.io/dsgame/catalog/wobble-wheels` is byte-identical except for the repo's `docs/` folder, so the catalog is not stale.
 
+Complementary document: `docs/wobble-wheels-levels-modernization.md` covers gameplay depth, physics, dynamic hazards and level expansion.
+
 ## Review summary
 
 **Verdict:** unusually solid for a vibe-coded game. It is static, dependency-light (planck.min.js only), has 30 levels with auto-proven solutions, real mobile + desktop input, and no runtime network calls except a Google Font. Suitable as the first portal pilot once the small blockers below are fixed.
