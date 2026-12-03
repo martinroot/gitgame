@@ -66,7 +66,10 @@
       "size_mb": 9.43,
       "license_ok": true,
       "why": "nine weapons, five worlds, ice-shatter combos, slow motion; OrbitControls pointer + keyboard; large but well-structured dist/sandbox.js with local assets",
-      "code": "MIT, node --check OK; external URLs are documentation/license links, not runtime dependencies (verify with network capture)"
+      "code": "MIT, node --check OK; external URLs are documentation/license links, not runtime dependencies (verify with network capture)",
+      "demo_path": "dist/",
+      "demo_url": "https://fapa.io/dsgame/catalog/afterlight/dist/",
+      "note": "root demo URL returns 403; entry is dist/index.html (catalog path=dist/)"
     },
     {
       "slug": "ricochet-rush",
@@ -83,7 +86,7 @@
       "slug": "jamblob-sandbox",
       "title": "Jamblob Sandbox",
       "stars": 5,
-      "source": "https://github.com/jamblob/jamblob-sandbox",
+      "source": "https://github.com/brepre109/jamblob-sandbox",
       "license": "MIT",
       "size_mb": 1.25,
       "license_ok": true,
@@ -94,7 +97,7 @@
       "slug": "swarmlings",
       "title": "Swarmlings",
       "stars": 5,
-      "source": "https://github.com/aifriendly/swarmlings",
+      "source": "https://github.com/shanchiehchiu/swarmlings",
       "license": "MIT",
       "size_mb": 0.34,
       "license_ok": true,
@@ -105,7 +108,7 @@
       "slug": "astra-smash-karts",
       "title": "Smash Karts Arena",
       "stars": 5,
-      "source": "https://github.com/martinroot/astra-smash-karts",
+      "source": "https://github.com/amsminn/gpt-6-astra-smash-karts",
       "license": "no SPDX license detected on GitHub",
       "size_mb": 2.89,
       "license_ok": false,
@@ -115,16 +118,46 @@
   ],
   "license_gate": {
     "rule": "Do not upload a game until license_ok is true or the repo owner explicitly allows redistribution.",
-    "blocked_slugs": ["ragdoll-drop", "wobble-wheels", "ricochet-rush", "astra-smash-karts"],
-    "licensed_fallbacks": ["bunbetsu-beat (MIT, 3D rhythm game, weaker mobile input)", "soccer-car (MIT, car soccer, desktop-oriented)", "dunekeep-rts (Apache-2.0, deep RTS, desktop-only)"]
+    "blocked_slugs": [
+      "ragdoll-drop",
+      "wobble-wheels",
+      "ricochet-rush",
+      "astra-smash-karts"
+    ],
+    "licensed_fallbacks": [
+      "bunbetsu-beat (MIT, 3D rhythm game, weaker mobile input)",
+      "soccer-car (MIT, car soccer, desktop-oriented)",
+      "dunekeep-rts (Apache-2.0, deep RTS, desktop-only)"
+    ]
   },
   "excluded_examples": [
-    {"slug": "hallowmere", "reason": "66 MB, 80 external URLs, heavy action RPG"},
-    {"slug": "tokken", "reason": "242 MB, 402 external URLs, PWA with netcode"},
-    {"slug": "timbertrail", "reason": "125 MB, 159 external URLs"},
-    {"slug": "h5-pvz-mahjong", "reason": "785 files, weak touch/keyboard signals"},
-    {"slug": "dunekeep-rts", "reason": "deep and Apache-2.0 but zero touch/keyboard event signals — desktop-only"},
-    {"slug": "lucky-bastard-astra", "reason": "good depth but no touch/keyboard signals, clicker-style"},
-    {"slug": "elevator-town", "reason": "simple kids game, no depth/controls signals"}
+    {
+      "slug": "hallowmere",
+      "reason": "66 MB, 80 external URLs, heavy action RPG"
+    },
+    {
+      "slug": "tokken",
+      "reason": "242 MB, 402 external URLs, PWA with netcode"
+    },
+    {
+      "slug": "timbertrail",
+      "reason": "125 MB, 159 external URLs"
+    },
+    {
+      "slug": "h5-pvz-mahjong",
+      "reason": "785 files, weak touch/keyboard signals"
+    },
+    {
+      "slug": "dunekeep-rts",
+      "reason": "deep and Apache-2.0 but zero touch/keyboard event signals — desktop-only"
+    },
+    {
+      "slug": "lucky-bastard-astra",
+      "reason": "good depth but no touch/keyboard signals, clicker-style"
+    },
+    {
+      "slug": "elevator-town",
+      "reason": "simple kids game, no depth/controls signals"
+    }
   ]
 }
