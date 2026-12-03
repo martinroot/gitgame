@@ -33,7 +33,9 @@
       "size_mb": 0.52,
       "license_ok": false,
       "why": "build wobbly cars from beams/wheels/springs/rockets, 30 maps; explicit phone support (joystick zone, pointer), keyboard, 81 level references",
-      "code": "plain JS modules including planck.min.js; node --check OK; gate: redistribution permission"
+      "code": "plain JS modules including planck.min.js; node --check OK; gate: redistribution permission",
+      "clean_deploy_url": "https://gitgame.live/wobble-wheels-clean/",
+      "clean_source_commit": "b36f4d3 (2026-10-07)"
     },
     {
       "slug": "soccer-game",
